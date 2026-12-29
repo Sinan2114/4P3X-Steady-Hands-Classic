@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": 0,
+  "players": 1,
+  "style": 0,
+  "pref": {
+    "sound": true,
+    "voice": true,
+    "motion": 0,
+    "buzz": false,
+    "quality": 1,
+    "assist": true,
+    "flat": false
+  },
+  "masters": {
+    "level": 1,
+    "speed": 40,
+    "adaptive": true,
+    "streak": 0
+  },
+  "boards": {
+    "0-1-1": {
+      "owners": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "points": [
+        100,
+        0
+      ],
+      "turn": 0,
+      "faults": 0,
+      "best": 0,
+      "cleared": false
+    }
+  },
+  "wins": 0,
+  "clean": 0
+}

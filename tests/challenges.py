@@ -54,6 +54,9 @@ def check_invites(page):
     before = read(page)
     tap(page, "records")
     tap(page, "scorecard")
+    preview = page.locator("img#ticketArt")
+    expect(preview).to_be_visible()
+    assert preview.get_attribute("src").startswith("blob:")
     with page.expect_download() as image:
         tap(page, "saveCard")
     png = Path(image.value.path()).read_bytes()

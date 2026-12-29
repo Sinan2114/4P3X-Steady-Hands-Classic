@@ -4,8 +4,9 @@
 
 Steady Hands™ Classic Edition is a free game by Kyzel Kreates™ and 4P3X AI™. This is a working plan. Features below are proposals until they appear in a release.
 
-## Available in v2.1.0 beta
+## Available in v2.1.1 beta
 
+- Score cards use local PNG files for both downloads and native sharing.
 - A UTC daily board, solo invitations, local QR codes and optional score cards.
 - A personal Hall of Fame, three starter worlds and local import of community packs.
 

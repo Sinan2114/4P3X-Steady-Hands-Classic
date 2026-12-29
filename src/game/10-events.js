@@ -14,8 +14,10 @@ function pause() {
     `
     <p>${worldName()} · ${esc(cast[data.id].name)}</p>
     ${btn('close', 'Resume', 'main')}
-    ${btn('home', storage ? 'Save and exit' : 'Title screen')}
-    <p data-saved ${storage ? '' : 'hidden'}>Completed lifts and buzzes are saved.</p>
+    ${pendingInvitation ? '<p>Your new invitation will open on exit.</p>' : ''}
+    ${scoreButton(tableSave)}
+    ${btn('home', modeSaved() ? 'Save and exit' : 'Title screen')}
+    <p data-saved ${storage && !extraMode() ? '' : 'hidden'}>Completed lifts and buzzes are saved.</p>
     ${sessionExport()}
     <p>An unfinished lift starts again when you return.</p>
   `
@@ -70,13 +72,27 @@ function action(name) {
   unlock();
   switch (name) {
     case 'close':
+      if ($('cardView') && playing) {
+        if (tableSave.owners.every(Boolean)) return finished();
+        paused = false;
+        return pause();
+      }
       close();
       if (!playing) home();
       return;
     case 'home':
       close();
-      return home();
+      home();
+      if (pendingInvitation) readInvitation();
+      return;
     case 'advance':
+      if (extraMode()) {
+        const guest = communityActive();
+        close();
+        home();
+        if (pendingInvitation) return readInvitation();
+        return guest ? communityMenu() : challenges();
+      }
       data.id = ((world() + 1) % 200) * 10;
       save();
       close();
@@ -99,6 +115,18 @@ function action(name) {
       return home();
     case 'settings':
       return options();
+    case 'challenges':
+      return challenges();
+    case 'daily':
+      return previewChallenge('daily=' + utcDay());
+    case 'invite':
+      return previewChallenge('play=' + data.id + '.' + data.masters.level);
+    case 'accept':
+      return acceptChallenge();
+    case 'community':
+      return communityMenu();
+    case 'scorecard':
+      return showCard();
     case 'records':
       return records();
     case 'help':
@@ -120,6 +148,9 @@ function action(name) {
       ui.querySelector('[data-a=fine]').setAttribute('aria-pressed', fineStick);
       return;
   }
+
+  if (name.startsWith('guest')) return communityAction(name);
+  if (name.startsWith('retry-')) return previewChallenge(name.slice(6));
 
   // The selectors carry a numeric character, difficulty or piece index.
   if (name.startsWith('pick')) return change(Number(name.slice(4)));
@@ -207,7 +238,7 @@ document.addEventListener('click', (e) => {
 });
 modal.oncancel = (e) => {
   e.preventDefault();
-  action(playing && tableSave.owners.every(Boolean) ? 'home' : 'close');
+  action(playing && !$('cardView') && tableSave.owners.every(Boolean) ? 'home' : 'close');
 };
 function suspendControls() {
   pointerTargets.clear();
@@ -268,6 +299,8 @@ window.onkeyup = (e) => {
   }
 };
 home();
+readInvitation();
+window.addEventListener('hashchange', readInvitation);
 document.fonts.ready.then(() => {
   if (!playing && !modal.open && !pointerTargets.size && !ui.contains(document.activeElement))
     home();

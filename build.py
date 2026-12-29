@@ -14,10 +14,10 @@ from pathlib import Path
 from tools.worlds import load_pack, unique_pairs
 
 ROOT = Path(__file__).resolve().parent
-VERSION = "2.1.0"
+VERSION = "2.1.1"
 BRAND = "4P3X AI™ · © 2026 Kyzel Kreates™"
 BANNER = f"/* {BRAND} */"
-DEFAULT_OUTPUT = ROOT / "dist" / "SteadyHands-2.1.0.html"
+DEFAULT_OUTPUT = ROOT / "dist" / f"SteadyHands-{VERSION}.html"
 SAVE_KEY = "4p3x.steadyhands.classic.1"
 ENGINE = (
     "00-shared",
@@ -266,7 +266,7 @@ def build(out=DEFAULT_OUTPUT, version=VERSION, world_pack=None):
             r"[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*)?", version
         )
     ):
-        raise ValueError("Use a dotted version such as 2.1.0")
+        raise ValueError("Use a dotted version such as 2.1.1")
     out = Path(out).absolute()
     if out.suffix.lower() != ".html" or out.is_symlink() or out.parent.resolve() != out.parent:
         raise ValueError("Choose a direct output path ending in .html")

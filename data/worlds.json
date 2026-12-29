@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "Games Room",
+    "light": "#ffda56",
+    "motif": null
+  },
+  {
+    "name": "Seaside Madness",
+    "light": "#ffc25d",
+    "motif": null
+  },
+  {
+    "name": "Jurassic Lark",
+    "light": "#f7bd43",
+    "motif": null
+  },
+  {
+    "name": "Wild West",
+    "light": "#ffcf62",
+    "motif": null
+  },
+  {
+    "name": "Monster Mansion",
+    "light": "#79efba",
+    "motif": null
+  },
+  {
+    "name": "Ancient Egypt",
+    "light": "#fcdc74",
+    "motif": null
+  },
+  {
+    "name": "Medieval Magic",
+    "light": "#8aeede",
+    "motif": null
+  },
+  {
+    "name": "OceanQuest",
+    "light": "#fcad54",
+    "motif": null
+  },
+  {
+    "name": "CosmosQuest",
+    "light": "#71e4ff",
+    "motif": null
+  },
+  {
+    "name": "Crystal Island",
+    "light": "#73f6ea",
+    "motif": null
+  },
+  {
+    "name": "Pirate Cove",
+    "light": "#ffc552",
+    "motif": "sail"
+  },
+  {
+    "name": "Volcano Valley",
+    "light": "#ffc453",
+    "motif": "fire"
+  },
+  {
+    "name": "Arctic Expedition",
+    "light": "#e9ffff",
+    "motif": "ice"
+  },
+  {
+    "name": "Jungle Fever",
+    "light": "#fde77d",
+    "motif": "leaf"
+  },
+  {
+    "name": "Desert Safari",
+    "light": "#ffeb95",
+    "motif": "dune"
+  },
+  {
+    "name": "Mountain Rescue",
+    "light": "#ffe39a",
+    "motif": "ice"
+  },
+  {
+    "name": "Secret Agent",
+    "light": "#55ffbf",
+    "motif": "city"
+  },
+  {
+    "name": "Treasure Island",
+    "light": "#ffcc41",
+    "motif": "sail"
+  },
+  {
+    "name": "Alien Invasion",
+    "light": "#97ff67",
+    "motif": "space"
+  },
+  {
+    "name": "Time Travellers",
+    "light": "#ffd659",
+    "motif": "time"
+  },
+  {
+    "name": "Farmyard Fiasco",
+    "light": "#ffde62",
+    "motif": "farm"
+  },
+  {
+    "name": "Kitchen Chaos",
+    "light": "#ffe386",
+    "motif": "cook"
+  },
+  {
+    "name": "Racing Rivals",
+    "light": "#f9da39",
+    "motif": "race"
+  },
+  {
+    "name": "Sporting Disasters",
+    "light": "#fbdc45",
+    "motif": "sport"
+  },
+  {
+    "name": "Rock Star Rescue",
+    "light": "#fcd051",
+    "motif": "music"
+  },
+  {
+    "name": "Circus Catastrophe",
+    "light": "#ffdc52",
+    "motif": "circus"
+  },
+  {
+    "name": "Theme Park Panic",
+    "light": "#fde354",
+    "motif": "circus"
+  },
+  {
+    "name": "Construction Chaos",
+    "light": "#ffdf43",
+    "motif": "city"
+  },
+  {
+    "name": "Trolley Tangle",
+    "light": "#ffdd36",
+    "motif": "shop"
+  },
+  {
+    "name": "Airport Antics",
+    "light": "#ffb456",
+    "motif": "cloud"
+  },
+  {
+    "name": "Zombie Town",
+    "light": "#e2ff68",
+    "motif": "haunt"
+  },
+  {
+    "name": "Vampire Castle",
+    "light": "#f4d572",
+    "motif": "haunt"
+  },
+  {
+    "name": "Dragon Kingdom",
+    "light": "#ffde55",
+    "motif": "fire"
+  },
+  {
+    "name": "Wizard Academy",
+    "light": "#52efd7",
+    "motif": "castle"
+  },
+  {
+    "name": "Enchanted Forest",
+    "light": "#fb92d4",
+    "motif": "leaf"
+  },
+  {
+    "name": "Candy Kingdom",
+    "light": "#79fff2",
+    "motif": "cook"
+  },
+  {
+    "name": "Ghost Train",
+    "light": "#93ffb1",
+    "motif": "haunt"
+  },
+  {
+    "name": "Arabian Adventures",
+    "light": "#f5c95e",
+    "motif": "dune"
+  },
+  {
+    "name": "Atlantis",
+    "light": "#3affe6",
+    "motif": "sea"
+  },
+  {
+    "name": "Dreamland",
+    "light": "#ffe2a0",
+    "motif": "cloud"
+  },
+  {
+    "name": "Immortail™",
+    "light": "#ffd369",
+    "motif": "dog"
+  },
+  {
+    "name": "BodyQuest™",
+    "light": "#6df5e9",
+    "motif": "heart"
+  },
+  {
+    "name": "MatterDive™",
+    "light": "#25ffdd",
+    "motif": "atom"
+  },
+  {
+    "name": "SoundCraft™",
+    "light": "#ffcb43",
+    "motif": "music"
+  },
+  {
+    "name": "LogicCity™",
+    "light": "#42ffcb",
+    "motif": "chip"
+  },
+  {
+    "name": "4P3X Orbital™",
+    "light": "#ffbb55",
+    "motif": "space"
+  },
+  {
+    "name": "SodiumCore™",
+    "light": "#f8a135",
+    "motif": "chip"
+  },
+  {
+    "name": "ResearchVerse™",
+    "light": "#fc72b6",
+    "motif": "atom"
+  },
+  {
+    "name": "Clockwork Arcade",
+    "light": "#ffdb52",
+    "motif": "city"
+  },
+  {
+    "name": "4P3X Ultimate Mayhem",
+    "light": "#ffd455",
+    "motif": "time"
+  },
+  {
+    "name": "Firefly Fen",
+    "light": "#ff6e9c",
+    "motif": "leaf"
+  },
+  {
+    "name": "Treetop Post",
+    "light": "#ffee6e",
+    "motif": "leaf"
+  },
+  {
+    "name": "Glacier Gardens",
+    "light": "#6effe2",
+    "motif": "ice"
+  },
+  {
+    "name": "Mango Monsoon",
+    "light": "#ffee6e",
+    "motif": "leaf"
+  },
+  {
+    "name": "Honeycomb Hill",
+    "light": "#ffcc6e",
+    "motif": "farm"
+  },
+  {
+    "name": "Canyon Echo",
+    "light": "#ffee6e",
+    "motif": "dune"
+  },
+  {
+    "name": "River Rapids",
+    "light": "#ff8b6e",
+    "motif": "sea"
+  },
+  {
+    "name": "Orchid Isles",
+    "light": "#6effe2",
+    "motif": "sail"
+  },
+  {
+    "name": "Thunder Mesa",
+    "light": "#ffee6e",
+    "motif": "dune"
+  },
+  {
+    "name": "Aurora Lodge",
+    "light": "#ffcc6e",
+    "motif": "ice"
+  },
+  {
+    "name": "Velvet Theatre",
+    "light": "#ffcc6e",
+    "motif": "circus"
+  },
+  {
+    "name": "Vinyl Vault",
+    "light": "#ffee6e",
+    "motif": "music"
+  },
+  {
+    "name": "Kite Carnival",
+    "light": "#ff6e9c",
+    "motif": "cloud"
+  },
+  {
+    "name": "Moonlight Cinema",
+    "light": "#ff6e9c",
+    "motif": "city"
+  },
+  {
+    "name": "Puppet Parade",
+    "light": "#ffee6e",
+    "motif": "circus"
+  },
+  {
+    "name": "Disco Diner",
+    "light": "#6effe2",
+    "motif": "cook"
+  },
+  {
+    "name": "Lantern Festival",
+    "light": "#ffcc6e",
+    "motif": "city"
+  },
+  {
+    "name": "Street Art Jam",
+    "light": "#ffcc6e",
+    "motif": "city"
+  },
+  {
+    "name": "Brass Band Bay",
+    "light": "#6effe2",
+    "motif": "music"
+  },
+  {
+    "name": "Starlight Awards",
+    "light": "#6effe2",
+    "motif": "music"
+  },
+  {
+    "name": "Button Borough",
+    "light": "#ff6e9c",
+    "motif": "shop"
+  },
+  {
+    "name": "Teacup Town",
+    "light": "#6effe2",
+    "motif": "cook"
+  },
+  {
+    "name": "Marble Maze",
+    "light": "#6ef3ff",
+    "motif": "race"
+  },
+  {
+    "name": "Pencil Planet",
+    "light": "#ffcc6e",
+    "motif": "shop"
+  },
+  {
+    "name": "Toybox Harbour",
+    "light": "#ffcc6e",
+    "motif": "sail"
+  },
+  {
+    "name": "Bakery Blunder",
+    "light": "#ff8b6e",
+    "motif": "cook"
+  },
+  {
+    "name": "Bubble Lab",
+    "light": "#ff6e9c",
+    "motif": "atom"
+  },
+  {
+    "name": "Clockmaker Lane",
+    "light": "#ffcc6e",
+    "motif": "time"
+  },
+  {
+    "name": "Snow Globe City",
+    "light": "#ff8b6e",
+    "motif": "ice"
+  },
+  {
+    "name": "Model Railway",
+    "light": "#ffcc6e",
+    "motif": "race"
+  },
+  {
+    "name": "Balloon Brigade",
+    "light": "#ff8b6e",
+    "motif": "cloud"
+  },
+  {
+    "name": "Kelp Cathedral",
+    "light": "#6effe2",
+    "motif": "sea"
+  },
+  {
+    "name": "Cloud Couriers",
+    "light": "#6effe2",
+    "motif": "cloud"
+  },
+  {
+    "name": "Lighthouse Watch",
+    "light": "#ffcc6e",
+    "motif": "sail"
+  },
+  {
+    "name": "Pearl Divers",
+    "light": "#ff8b6e",
+    "motif": "sea"
+  },
+  {
+    "name": "Windmill Heights",
+    "light": "#6ef3ff",
+    "motif": "farm"
+  },
+  {
+    "name": "Coral Carnival",
+    "light": "#ff6e9c",
+    "motif": "sea"
+  },
+  {
+    "name": "Airship Alley",
+    "light": "#ffcc6e",
+    "motif": "cloud"
+  },
+  {
+    "name": "Harbour Lights",
+    "light": "#ffee6e",
+    "motif": "sail"
+  },
+  {
+    "name": "Eye of the Storm",
+    "light": "#6effe2",
+    "motif": "cloud"
+  },
+  {
+    "name": "Midnight Library",
+    "light": "#ff8b6e",
+    "motif": "castle"
+  },
+  {
+    "name": "Neon Metro",
+    "light": "#6effe2",
+    "motif": "city"
+  },
+  {
+    "name": "Mirror Palace",
+    "light": "#ffcc6e",
+    "motif": "castle"
+  },
+  {
+    "name": "Meteor Motel",
+    "light": "#ff6e9c",
+    "motif": "space"
+  },
+  {
+    "name": "Mushroom Hollow",
+    "light": "#6effe2",
+    "motif": "leaf"
+  },
+  {
+    "name": "Paper Dragon",
+    "light": "#ffcc6e",
+    "motif": "castle"
+  },
+  {
+    "name": "Jelly Moon",
+    "light": "#ffee6e",
+    "motif": "space"
+  },
+  {
+    "name": "Sunken City",
+    "light": "#ff6e9c",
+    "motif": "sea"
+  },
+  {
+    "name": "Prism Circuit",
+    "light": "#ffee6e",
+    "motif": "chip"
+  },
+  {
+    "name": "Century Stadium",
+    "light": "#ffcc6e",
+    "motif": "time"
+  },
+  {
+    "name": "Video Shop Panic",
+    "light": "#2bf6ec",
+    "motif": "city"
+  },
+  {
+    "name": "BMX Spoke Sprint",
+    "light": "#7ebefb",
+    "motif": "sport"
+  },
+  {
+    "name": "Cassette Chaos",
+    "light": "#fb7e9a",
+    "motif": "music"
+  },
+  {
+    "name": "Breakdance Battle",
+    "light": "#7efb87",
+    "motif": "music"
+  },
+  {
+    "name": "School Disco",
+    "light": "#ab7efb",
+    "motif": "music"
+  },
+  {
+    "name": "Pocket Money Toys",
+    "light": "#fbd07e",
+    "motif": "shop"
+  },
+  {
+    "name": "Saturday Morning TV",
+    "light": "#7efbf4",
+    "motif": "city"
+  },
+  {
+    "name": "Neon Bowling",
+    "light": "#fb7ede",
+    "motif": "sport"
+  },
+  {
+    "name": "Skateboard Showdown",
+    "light": "#b9fb7e",
+    "motif": "sport"
+  },
+  {
+    "name": "The Ultimate 80s Party",
+    "light": "#ffe447",
+    "motif": "music"
+  },
+  {
+    "name": "Fish & Chip Frenzy",
+    "light": "#fb8c7e",
+    "motif": "cook"
+  },
+  {
+    "name": "Double-Decker Disaster",
+    "light": "#7efbb1",
+    "motif": "city"
+  },
+  {
+    "name": "Village Fête",
+    "light": "#d57efb",
+    "motif": "farm"
+  },
+  {
+    "name": "Caravan Calamity",
+    "light": "#fbf97e",
+    "motif": "city"
+  },
+  {
+    "name": "Rainy Bank Holiday",
+    "light": "#7ed8fb",
+    "motif": "cloud"
+  },
+  {
+    "name": "Crazy Golf",
+    "light": "#fb7eb4",
+    "motif": "sport"
+  },
+  {
+    "name": "Pier Pressure",
+    "light": "#90fb7e",
+    "motif": "sea"
+  },
+  {
+    "name": "Garden Centre Madness",
+    "light": "#927efb",
+    "motif": "shop"
+  },
+  {
+    "name": "Country Fair",
+    "light": "#fbb67e",
+    "motif": "farm"
+  },
+  {
+    "name": "Village Cake Stall",
+    "light": "#7efbda",
+    "motif": "cook"
+  },
+  {
+    "name": "Parisian Pastries",
+    "light": "#fb7ef7",
+    "motif": "cook"
+  },
+  {
+    "name": "Venetian Canals",
+    "light": "#d3fb7e",
+    "motif": "sail"
+  },
+  {
+    "name": "Tokyo Nights",
+    "light": "#7eaffb",
+    "motif": "city"
+  },
+  {
+    "name": "Hawaiian Holiday",
+    "light": "#fb7e8a",
+    "motif": "sea"
+  },
+  {
+    "name": "Australian Outback",
+    "light": "#7efb97",
+    "motif": "dune"
+  },
+  {
+    "name": "Brazilian Carnival",
+    "light": "#bb7efb",
+    "motif": "music"
+  },
+  {
+    "name": "Canadian Wilderness",
+    "light": "#fbe07e",
+    "motif": "leaf"
+  },
+  {
+    "name": "Swiss Chocolate Factory",
+    "light": "#7ef2fb",
+    "motif": "cook"
+  },
+  {
+    "name": "Greek Island Escape",
+    "light": "#fb7ece",
+    "motif": "sail"
+  },
+  {
+    "name": "World Explorer",
+    "light": "#a9fb7e",
+    "motif": "city"
+  },
+  {
+    "name": "Stone Age Shenanigans",
+    "light": "#7e85fb",
+    "motif": "dune"
+  },
+  {
+    "name": "Roman Empire",
+    "light": "#fb9c7e",
+    "motif": "castle"
+  },
+  {
+    "name": "Viking Voyage",
+    "light": "#7efbc0",
+    "motif": "sail"
+  },
+  {
+    "name": "Tudor Trouble",
+    "light": "#e57efb",
+    "motif": "castle"
+  },
+  {
+    "name": "Victorian London",
+    "light": "#edfb7e",
+    "motif": "city"
+  },
+  {
+    "name": "Industrial Revolution",
+    "light": "#7ec8fb",
+    "motif": "chip"
+  },
+  {
+    "name": "Roaring Twenties",
+    "light": "#fb7ea4",
+    "motif": "music"
+  },
+  {
+    "name": "Fabulous Fifties",
+    "light": "#80fb7e",
+    "motif": "race"
+  },
+  {
+    "name": "Swinging Sixties",
+    "light": "#a17efb",
+    "motif": "music"
+  },
+  {
+    "name": "History Unleashed",
+    "light": "#fbc67e",
+    "motif": "time"
+  },
+  {
+    "name": "Dog Training Academy",
+    "light": "#7efbea",
+    "motif": "dog"
+  },
+  {
+    "name": "Cat Café",
+    "light": "#fb7ee8",
+    "motif": "dog"
+  },
+  {
+    "name": "Alpaca Adventures",
+    "light": "#c3fb7e",
+    "motif": "farm"
+  },
+  {
+    "name": "Penguin Pool",
+    "light": "#7e9ffb",
+    "motif": "ice"
+  },
+  {
+    "name": "Elephant Sanctuary",
+    "light": "#fb827e",
+    "motif": "leaf"
+  },
+  {
+    "name": "Monkey Business",
+    "light": "#7efba7",
+    "motif": "leaf"
+  },
+  {
+    "name": "Reptile Rescue",
+    "light": "#cb7efb",
+    "motif": "dune"
+  },
+  {
+    "name": "Butterfly House",
+    "light": "#fbef7e",
+    "motif": "leaf"
+  },
+  {
+    "name": "Wildlife Hospital",
+    "light": "#7ee2fb",
+    "motif": "dog"
+  },
+  {
+    "name": "Ultimate Animal Rescue",
+    "light": "#fb7ebe",
+    "motif": "dog"
+  },
+  {
+    "name": "Plumber Problems",
+    "light": "#9afb7e",
+    "motif": "city"
+  },
+  {
+    "name": "Painter Pandemonium",
+    "light": "#887efb",
+    "motif": "city"
+  },
+  {
+    "name": "Hairdresser Horror",
+    "light": "#fbac7e",
+    "motif": "shop"
+  },
+  {
+    "name": "Dentist Disaster",
+    "light": "#7efbd0",
+    "motif": "city"
+  },
+  {
+    "name": "Post Office Panic",
+    "light": "#f57efb",
+    "motif": "shop"
+  },
+  {
+    "name": "Mechanic Mayhem",
+    "light": "#ddfb7e",
+    "motif": "race"
+  },
+  {
+    "name": "Fire Station Frenzy",
+    "light": "#7eb9fb",
+    "motif": "fire"
+  },
+  {
+    "name": "Dustbin Dash",
+    "light": "#fb7e94",
+    "motif": "city"
+  },
+  {
+    "name": "Magic Show Mishaps",
+    "light": "#7efb8d",
+    "motif": "haunt"
+  },
+  {
+    "name": "The World's Worst Employee",
+    "light": "#b17efb",
+    "motif": "city"
+  },
+  {
+    "name": "Mount Olympus",
+    "light": "#fbd67e",
+    "motif": "cloud"
+  },
+  {
+    "name": "Giant's Causeway",
+    "light": "#7efbfa",
+    "motif": "sea"
+  },
+  {
+    "name": "Loch Monster Hunt",
+    "light": "#fb7ed8",
+    "motif": "sea"
+  },
+  {
+    "name": "Unicorn Valley",
+    "light": "#b3fb7e",
+    "motif": "castle"
+  },
+  {
+    "name": "Mermaid Lagoon",
+    "light": "#7e8ffb",
+    "motif": "sea"
+  },
+  {
+    "name": "Troll Bridge",
+    "light": "#fb927e",
+    "motif": "leaf"
+  },
+  {
+    "name": "Phoenix Mountain",
+    "light": "#7efbb6",
+    "motif": "fire"
+  },
+  {
+    "name": "Cyclops Cavern",
+    "light": "#db7efb",
+    "motif": "haunt"
+  },
+  {
+    "name": "Lost City of Gold",
+    "light": "#f7fb7e",
+    "motif": "dune"
+  },
+  {
+    "name": "Realm of Legends",
+    "light": "#7ed2fb",
+    "motif": "castle"
+  },
+  {
+    "name": "Flying Car Factory",
+    "light": "#fb7eae",
+    "motif": "race"
+  },
+  {
+    "name": "Hologram Hotel",
+    "light": "#8afb7e",
+    "motif": "city"
+  },
+  {
+    "name": "Robot Repair Shop",
+    "light": "#977efb",
+    "motif": "chip"
+  },
+  {
+    "name": "Mars Colony",
+    "light": "#fbbc7e",
+    "motif": "space"
+  },
+  {
+    "name": "Teleportation Trouble",
+    "light": "#7efbe0",
+    "motif": "atom"
+  },
+  {
+    "name": "Artificial Gravity",
+    "light": "#fb7ef2",
+    "motif": "atom"
+  },
+  {
+    "name": "Cyber City",
+    "light": "#cdfb7e",
+    "motif": "chip"
+  },
+  {
+    "name": "Quantum Laboratory",
+    "light": "#7ea9fb",
+    "motif": "atom"
+  },
+  {
+    "name": "Deep Space Hospital",
+    "light": "#fb7e84",
+    "motif": "space"
+  },
+  {
+    "name": "The Year 3000",
+    "light": "#7efb9d",
+    "motif": "time"
+  },
+  {
+    "name": "Pizza Planetarium",
+    "light": "#c17efb",
+    "motif": "cook"
+  },
+  {
+    "name": "Ice Cream Island",
+    "light": "#fbe57e",
+    "motif": "ice"
+  },
+  {
+    "name": "Burger Bonanza",
+    "light": "#7eecfb",
+    "motif": "cook"
+  },
+  {
+    "name": "Chocolate River",
+    "light": "#fb7ec8",
+    "motif": "cook"
+  },
+  {
+    "name": "Breakfast Bedlam",
+    "light": "#a4fb7e",
+    "motif": "cook"
+  },
+  {
+    "name": "Popcorn Panic",
+    "light": "#7e7ffb",
+    "motif": "cook"
+  },
+  {
+    "name": "Doughnut Disaster",
+    "light": "#fba27e",
+    "motif": "cook"
+  },
+  {
+    "name": "Jelly & Custard Castle",
+    "light": "#7efbc6",
+    "motif": "castle"
+  },
+  {
+    "name": "Fruit Machine Madness",
+    "light": "#eb7efb",
+    "motif": "farm"
+  },
+  {
+    "name": "The Great Food Fight",
+    "light": "#e7fb7e",
+    "motif": "cook"
+  },
+  {
+    "name": "Gravity Gone Wrong",
+    "light": "#7ec3fb",
+    "motif": "space"
+  },
+  {
+    "name": "The Shrinking Room",
+    "light": "#fb7e9e",
+    "motif": "atom"
+  },
+  {
+    "name": "Backwards Boulevard",
+    "light": "#7efb83",
+    "motif": "city"
+  },
+  {
+    "name": "Invisible Island",
+    "light": "#a77efb",
+    "motif": "sea"
+  },
+  {
+    "name": "The Moving Mansion",
+    "light": "#fbcc7e",
+    "motif": "haunt"
+  },
+  {
+    "name": "Chaos Factory",
+    "light": "#7efbf0",
+    "motif": "chip"
+  },
+  {
+    "name": "The Impossible Playground",
+    "light": "#fb7ee2",
+    "motif": "sport"
+  },
+  {
+    "name": "Masters of Mayhem",
+    "light": "#bdfb7e",
+    "motif": "circus"
+  },
+  {
+    "name": "Return to the Games Room",
+    "light": "#5df7f1",
+    "motif": "time"
+  },
+  {
+    "name": "The Double Century",
+    "light": "#ffd655",
+    "motif": "time"
+  }
+]

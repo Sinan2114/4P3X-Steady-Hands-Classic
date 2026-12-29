@@ -1,0 +1,11 @@
+{
+  "fontOrder": [
+    "SpaceGrotesk_700Bold.woff",
+    "BarlowCondensed_700Bold_Italic.woff",
+    "SpaceGrotesk_400Regular.woff"
+  ],
+  "fontNoticeOrder": [
+    "space-grotesk-OFL.txt",
+    "barlow-condensed-OFL.txt"
+  ]
+}

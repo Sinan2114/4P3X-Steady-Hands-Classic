@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="62" viewBox="0 0 288 62" role="img" aria-labelledby="title">
+  <title id="title">Play now in your browser</title>
+  <rect fill="#072f41" y="3" width="288" height="59" rx="19"/>
+  <rect fill="#ffcf43" stroke="#072f41" stroke-width="3" x="1.5" y="1.5" width="285" height="55" rx="18"/>
+  <circle fill="#ae2027" cx="43" cy="29" r="18"/>
+  <path fill="#fffaf0" d="M39 19v20l14-10Z"/>
+  <text x="162" y="39" fill="#072f41" font-family="DejaVu Sans, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">PLAY NOW</text>
+</svg>

@@ -1,0 +1,167 @@
+{
+  "42": {
+    "name": "Lantern Harbour",
+    "characters": [
+      {
+        "name": "Nell",
+        "theme": "Lighthouse keeper",
+        "parts": [
+          "Lamp Wick",
+          "Brass Bell",
+          "Glass Prism",
+          "Oil Can",
+          "Spare Bulb",
+          "Fog Horn",
+          "Door Key",
+          "Tool Belt",
+          "Signal Flag",
+          "Log Book"
+        ]
+      },
+      {
+        "name": "Jory",
+        "theme": "Harbour pilot",
+        "parts": [
+          "Tide Chart",
+          "Compass",
+          "Rope Coil",
+          "Cap Badge",
+          "Radio Dial",
+          "Sea Map",
+          "Spyglass",
+          "Stopwatch",
+          "Boat Hook",
+          "Wind Gauge"
+        ]
+      },
+      {
+        "name": "Marnie",
+        "theme": "Quayside baker",
+        "parts": [
+          "Kettle Whistle",
+          "Rolling Pin",
+          "Flour Scoop",
+          "Bun Tin",
+          "Jam Spoon",
+          "Tea Towel",
+          "Pastry Brush",
+          "Sugar Cube",
+          "Cake Slice",
+          "Oven Mitt"
+        ]
+      },
+      {
+        "name": "Finn",
+        "theme": "Ferry skipper",
+        "parts": [
+          "Ferry Ticket",
+          "Ship Wheel",
+          "Life Ring",
+          "Anchor Pin",
+          "Deck Brush",
+          "Seat Bolt",
+          "Bow Light",
+          "Bell Rope",
+          "Gate Latch",
+          "Water Jug"
+        ]
+      },
+      {
+        "name": "Wren",
+        "theme": "Sail maker",
+        "parts": [
+          "Sail Needle",
+          "Wax Thread",
+          "Canvas Roll",
+          "Brass Eyelet",
+          "Scissors",
+          "Measuring Tape",
+          "Wooden Peg",
+          "Patch Kit",
+          "Soft Chalk",
+          "Thimble"
+        ]
+      },
+      {
+        "name": "Sol",
+        "theme": "Shoreline painter",
+        "parts": [
+          "Red Paint",
+          "Blue Paint",
+          "Ochre",
+          "Flat Brush",
+          "Palette Knife",
+          "Table Easel",
+          "Ink Pot",
+          "Sketchbook",
+          "Sponge",
+          "Frame Hook"
+        ]
+      },
+      {
+        "name": "Kit",
+        "theme": "Clock mender",
+        "parts": [
+          "Ratchet",
+          "Gear Wheel",
+          "Brass Spring",
+          "Minute Hand",
+          "Hour Hand",
+          "Tiny Screw",
+          "Clock Face",
+          "Winding Key",
+          "Pendulum",
+          "Alarm Bell"
+        ]
+      },
+      {
+        "name": "Iona",
+        "theme": "Rock pool guide",
+        "parts": [
+          "Shell Guide",
+          "Waterproof Pen",
+          "Folding Lens",
+          "Green Bucket",
+          "Tide Watch",
+          "Field Notes",
+          "Sample Tray",
+          "Pebble",
+          "Sun Hat",
+          "Sea Glass"
+        ]
+      },
+      {
+        "name": "Perry",
+        "theme": "Kite builder",
+        "parts": [
+          "Paper Tail",
+          "Blue Ribbon",
+          "Wooden Spar",
+          "String Reel",
+          "Tissue Paper",
+          "Glue Pot",
+          "Gold Star",
+          "Corner Patch",
+          "Kite Handle",
+          "Wind Sock"
+        ]
+      },
+      {
+        "name": "Bryn",
+        "theme": "Pier musician",
+        "parts": [
+          "Drum Key",
+          "Brass Valve",
+          "Bow Rosin",
+          "Music Stand",
+          "Guitar Pick",
+          "Spare Reed",
+          "Tuning Fork",
+          "Drum Stick",
+          "Triangle",
+          "Sheet Clip"
+        ]
+      }
+    ]
+  }
+}

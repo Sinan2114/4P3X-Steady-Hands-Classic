@@ -4,3 +4,6 @@
 *.webp binary
 *.png binary
 *.mp4 binary
+
+# Preserve the original licence bytes when importing a source ZIP.
+assets/fonts/*-OFL.txt -text

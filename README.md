@@ -1,27 +1,48 @@
+<p align="center">
+  <a href="https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/"><img src="https://raw.githubusercontent.com/kyzelkreates/4P3X-Steady-Hands-Classic/main/docs/banner.png" width="820" alt="Steady Hands™ Classic Edition by Kyzel Kreates™ and 4P3X AI™. Pip’s arcade board and 200 worlds."></a>
+</p>
+
+<p align="center">
+  <a href="https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/"><img src="https://raw.githubusercontent.com/kyzelkreates/4P3X-Steady-Hands-Classic/main/docs/play.svg" width="254" alt="Play now in your browser"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/actions/workflows/qa.yml"><img src="https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/actions/workflows/qa.yml/badge.svg?branch=main" alt="Classic offline regression status"></a>
+  <a href="https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/kyzelkreates/4P3X-Steady-Hands-Classic/main/docs/badges.svg" alt="MIT licence · Offline HTML download"></a>
+</p>
+
 # Steady Hands™ Classic Edition
 
-**v2.0.0 public beta** · A browser game by **Kyzel Kreates™** and **4P3X AI™**
+**Can you clear ten pieces without a buzz?** Start with Pip in the Games Room. Guide the tweezers inside the rim, grip the gold pin and lift. A buzz costs up to 25 points and ends your turn. Play solo or pass the device to a friend.
 
-Guide the tweezers through the opening, grip the gold pin and lift the piece without touching the rim. Clear ten pieces to finish a board. A buzz costs up to 25 points and ends your turn.
+**[Play now](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)** · [Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0-Source.zip) · [v2.0.0 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.0.0)
 
-[Download the game](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0-Source.zip)
+## Your first lift
 
-<p>
-  <img src="docs/title.png" alt="Title screen with the world selector and solo or two-player controls" width="230">
-  <img src="docs/board.png" alt="Vintage board with ten selectable pieces and a score display" width="230">
+1. Pick **World 001**, choose **Pip** and select **Tick-tock**.
+2. Drag the board or use the pad. Centre the tips inside the rim, then tap **Lower**.
+3. Line up with the gold pin. Tap **Grip** briefly, move to the centre and tap **Lift** when ready.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/kyzelkreates/4P3X-Steady-Hands-Classic/main/docs/board.png">
+    <img src="https://raw.githubusercontent.com/kyzelkreates/4P3X-Steady-Hands-Classic/main/docs/gameplay.gif" width="275" alt="Pip’s first board. The player steers the tweezers, grips the gold pin and lifts Tick-tock for 100 points.">
+  </picture>
 </p>
+
+[Still image of the board](docs/board.png) · [Title screen](docs/title.png) · [Community roadmap](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/ROADMAP.md) · [World showcase](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/SHOWCASE.md)
 
 ## Play offline
 
-Save the HTML and open it in a current browser. If your phone only shows a preview, download the player ZIP, extract it in Files, then open the HTML from Downloads. No account or server is needed to play.
+The play link needs a connection to load. For an offline restart, download the HTML and open it in a current browser. If your phone only shows a preview, extract the player ZIP in Files and open the HTML from Downloads. No account, installation or game server is needed.
+
+**Moving between the online game and a downloaded copy?** They use separate browser storage. On the old board, choose **Settings → Export save** from the title screen. In the new copy, back up any existing progress before using **Import save**. An import replaces progress. If you see “Session only”, export before closing.
 
 - Pick any of **200 worlds**. Each has ten character slots. Play solo or pass the device after a lift or buzz.
 - Choose a piece. Drag on the board or use the pad. Tap **Lower**, **Grip**, then **Lift** when aligned. Release quickly on fragile grips. Wait for shutters to open.
 - On a keyboard use Tab to select a piece, arrows to steer, Space or Enter to operate and Escape to pause.
-- The five difficulty settings change the precision required. **Fine** slows movement by 70%. Settings includes joystick speed, a wider grip, reduced motion, vibration and a lightweight 2D board.
+- The five difficulty settings change the precision required. **Fine** slows movement by 70%. In Settings you can adjust joystick speed, enable a wider grip or vibration, reduce motion and choose lightweight 2D.
 - 3D uses WebGL 2 when available. Slow or interrupted 3D play can switch to 2D. VexSpark™ guidance uses an available local English voice. The on-screen instructions and sound effects work without one.
-
-**Keep a backup.** Use Settings → Export save before changing devices or opening a new version. Local file storage depends on the browser. Import a Classic JSON backup in Settings. If the game says “Session only”, export before closing.
 
 ## Build from source
 
@@ -43,14 +64,18 @@ python build.py --world-pack my-world.json --output custom/index.html
 
 Slot 42 replaces World 43. Slots are zero-based. Slot zero is reserved for the tutorial. Each override contains ten characters with ten part names each. Custom packs use separate saves. Export before changing a pack.
 
+Try [Lantern Harbour](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/SHOWCASE.md), our example pack for World 043. The [showcase](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/SHOWCASE.md#community-submissions) explains how to submit an original world and choose a public credit.
+
 ## Help test the beta
 
-Start with the [test guide](docs/TESTING.md) or [architecture notes](docs/ARCHITECTURE.md). Reports from modest phones, tablets and keyboard-only players are especially useful. Include the browser, input method, world and steps to reproduce. Keep personal saves out of public issues.
+- **Playtesters** can follow the [device guide](docs/TESTING.md#device-checks) and [report an issue](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/issues/new/choose). Include the version, browser, world, input and steps. Keep personal saves out of reports.
+- **First-time contributors** can pick a [good first issue](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or improve a control explanation.
+- **Developers** can read the [architecture notes](docs/ARCHITECTURE.md), [run the tests](docs/TESTING.md) or review the [roadmap](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/blob/main/docs/ROADMAP.md).
 
-Local testing uses simulated input and browser rendering. Physical Android and laptop performance, voice output and vibration still need device testing.
+The regression badge shows the most recent manual run on main. Automated tests cover physics, browser behaviour and archive rebuilds. Real phone and laptop performance, speech and vibration still need hands-on testing.
 
 [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md)
 
 ## Licence
 
-The original code and game content use the [MIT licence](LICENSE). Trademarks are reserved. The renderer and fonts retain their [third-party notices](THIRD_PARTY_NOTICES.md).
+Steady Hands™ Classic Edition is a Kyzel Kreates™ and 4P3X AI™ project. Original code and game content use the [MIT licence](LICENSE). Trademarks are reserved. The renderer and fonts retain their [third-party notices](THIRD_PARTY_NOTICES.md).

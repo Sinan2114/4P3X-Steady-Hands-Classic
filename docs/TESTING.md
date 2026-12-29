@@ -27,6 +27,7 @@ python tests/browser_test.py
 python tests/browser_test.py --gl --output qa/gl-results.json
 python tests/open_file.py
 python tests/controls_test.py
+python tests/challenges.py
 python tests/input_release.py
 python tests/resilience.py
 python tests/save_release.py

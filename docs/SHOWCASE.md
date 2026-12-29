@@ -2,6 +2,8 @@
 
 [Play the original 200 worlds](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/) · [Community roadmap](ROADMAP.md) · [Contributing](../CONTRIBUTING.md)
 
+Open **Challenges → Community worlds** to play three starter packs by Kyzel Kreates™. Try Lantern Harbour, Midnight Railway or Cloud Kitchen. Each has a separate local save. Choose **Save example** for an editable pack, then use **Load JSON** for a private test. Imported pack progress lasts until reload or replacement.
+
 ## Lantern Harbour
 
 **Starter pack by Kyzel Kreates™ and 4P3X AI™** · [View the JSON](lantern-harbour.json) · [Download the pack](https://raw.githubusercontent.com/kyzelkreates/4P3X-Steady-Hands-Classic/main/docs/lantern-harbour.json)

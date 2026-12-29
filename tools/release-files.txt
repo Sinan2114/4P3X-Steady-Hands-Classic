@@ -2,6 +2,7 @@
 .gitattributes
 .github/ISSUE_TEMPLATE/bug_report.md
 .github/ISSUE_TEMPLATE/enhancement.md
+.github/workflows/pages.yml
 .github/workflows/qa.yml
 .gitignore
 .prettierrc.json
@@ -18,6 +19,7 @@ assets/fonts/barlow-condensed-OFL.txt
 assets/fonts/space-grotesk-OFL.txt
 build.py
 data/asset-map.json
+data/community.json
 data/customisations.json
 data/piece-shapes.json
 data/roster.txt
@@ -25,8 +27,11 @@ data/worlds.json
 docs/ARCHITECTURE.md
 docs/DEPENDENCIES.md
 docs/PLAYABLE.sha256
+docs/ROADMAP.md
+docs/SHOWCASE.md
 docs/TESTING.md
 docs/board.png
+docs/lantern-harbour.json
 docs/title.png
 pyproject.toml
 src/classic.css
@@ -55,6 +60,10 @@ src/game/07-controls.js
 src/game/08-round.js
 src/game/09-render.js
 src/game/10-events.js
+src/game/11-challenges.js
+src/game/12-share.js
+src/game/13-community.js
+src/game/14-social.js
 src/start.html
 tests/audio_failure.py
 tests/browser/engine.js
@@ -62,6 +71,7 @@ tests/browser/full.js
 tests/browser/projection.js
 tests/browser/safety.js
 tests/browser_test.py
+tests/challenges.py
 tests/controls_test.py
 tests/download.py
 tests/grips.cjs

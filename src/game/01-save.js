@@ -126,6 +126,7 @@ function storageWarning(reason) {
     $('warn').textContent = reason + ' · Export before closing';
     $('warn').hidden = false;
   }
+  if ($('play') && extraMode()) return;
   if ($('session')) $('session').hidden = false;
   // An open dialog can outlive a quota failure or a write in a second tab.
   if (modal.open) {
@@ -145,6 +146,8 @@ try {
   storageWarning(savedRaw === null ? 'Storage unavailable' : 'Unreadable save protected');
 }
 function save() {
+  if (communityActive()) return saveCommunity();
+  if (challenge) return saveChallenge();
   if (!storage) return false;
   try {
     // A stale tab can keep playing and export its session, but cannot discard newer progress.

@@ -87,6 +87,7 @@ function showTurnResult(attempt, won, deduction) {
 }
 
 function sessionExport() {
+  if (extraMode()) return '<p>' + esc(modeStatus()) + '</p>';
   return `<div data-session ${storage ? 'hidden' : ''}>
     <p role="status">Session only. Export before closing.</p>
     ${btn('export', 'Export save')}
@@ -110,7 +111,8 @@ function finished() {
     <div class="stats">${results.join(' &nbsp; ')}</div>
     <p>${summary}</p>
     ${sessionExport()}
-    ${btn('advance', world() === 199 ? 'Back to World 1' : 'Next world', 'main')}
+    ${btn('advance', advanceLabel(), 'main')}
+    ${scoreButton(tableSave)}
     ${btn('replay', 'Replay')}
     ${btn('home', 'Title screen')}
   `

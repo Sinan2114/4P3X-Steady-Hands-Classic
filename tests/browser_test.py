@@ -14,7 +14,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-HTML = ROOT / "dist/SteadyHands-2.0.0.html"
+HTML = ROOT / "dist/SteadyHands-2.1.0.html"
 SCRIPT = (ROOT / "dist/check.js").read_text(encoding="utf-8")
 PREFIX = SCRIPT[: SCRIPT.index("// src/game/05-menu.js")]
 SCRIPT_BEFORE_BOOT = SCRIPT[: SCRIPT.rindex("\nhome();")]

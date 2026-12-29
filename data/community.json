@@ -1,0 +1,497 @@
+{
+  "42": {
+    "name": "Lantern Harbour",
+    "characters": [
+      {
+        "name": "Nell",
+        "theme": "Lighthouse keeper",
+        "parts": [
+          "Lamp Wick",
+          "Brass Bell",
+          "Glass Prism",
+          "Oil Can",
+          "Spare Bulb",
+          "Fog Horn",
+          "Door Key",
+          "Tool Belt",
+          "Signal Flag",
+          "Log Book"
+        ]
+      },
+      {
+        "name": "Jory",
+        "theme": "Harbour pilot",
+        "parts": [
+          "Tide Chart",
+          "Compass",
+          "Rope Coil",
+          "Cap Badge",
+          "Radio Dial",
+          "Sea Map",
+          "Spyglass",
+          "Stopwatch",
+          "Boat Hook",
+          "Wind Gauge"
+        ]
+      },
+      {
+        "name": "Marnie",
+        "theme": "Quayside baker",
+        "parts": [
+          "Kettle Whistle",
+          "Rolling Pin",
+          "Flour Scoop",
+          "Bun Tin",
+          "Jam Spoon",
+          "Tea Towel",
+          "Pastry Brush",
+          "Sugar Cube",
+          "Cake Slice",
+          "Oven Mitt"
+        ]
+      },
+      {
+        "name": "Finn",
+        "theme": "Ferry skipper",
+        "parts": [
+          "Ferry Ticket",
+          "Ship Wheel",
+          "Life Ring",
+          "Anchor Pin",
+          "Deck Brush",
+          "Seat Bolt",
+          "Bow Light",
+          "Bell Rope",
+          "Gate Latch",
+          "Water Jug"
+        ]
+      },
+      {
+        "name": "Wren",
+        "theme": "Sail maker",
+        "parts": [
+          "Sail Needle",
+          "Wax Thread",
+          "Canvas Roll",
+          "Brass Eyelet",
+          "Scissors",
+          "Measuring Tape",
+          "Wooden Peg",
+          "Patch Kit",
+          "Soft Chalk",
+          "Thimble"
+        ]
+      },
+      {
+        "name": "Sol",
+        "theme": "Shoreline painter",
+        "parts": [
+          "Red Paint",
+          "Blue Paint",
+          "Ochre",
+          "Flat Brush",
+          "Palette Knife",
+          "Table Easel",
+          "Ink Pot",
+          "Sketchbook",
+          "Sponge",
+          "Frame Hook"
+        ]
+      },
+      {
+        "name": "Kit",
+        "theme": "Clock mender",
+        "parts": [
+          "Ratchet",
+          "Gear Wheel",
+          "Brass Spring",
+          "Minute Hand",
+          "Hour Hand",
+          "Tiny Screw",
+          "Clock Face",
+          "Winding Key",
+          "Pendulum",
+          "Alarm Bell"
+        ]
+      },
+      {
+        "name": "Iona",
+        "theme": "Rock pool guide",
+        "parts": [
+          "Shell Guide",
+          "Waterproof Pen",
+          "Folding Lens",
+          "Green Bucket",
+          "Tide Watch",
+          "Field Notes",
+          "Sample Tray",
+          "Pebble",
+          "Sun Hat",
+          "Sea Glass"
+        ]
+      },
+      {
+        "name": "Perry",
+        "theme": "Kite builder",
+        "parts": [
+          "Paper Tail",
+          "Blue Ribbon",
+          "Wooden Spar",
+          "String Reel",
+          "Tissue Paper",
+          "Glue Pot",
+          "Gold Star",
+          "Corner Patch",
+          "Kite Handle",
+          "Wind Sock"
+        ]
+      },
+      {
+        "name": "Bryn",
+        "theme": "Pier musician",
+        "parts": [
+          "Drum Key",
+          "Brass Valve",
+          "Bow Rosin",
+          "Music Stand",
+          "Guitar Pick",
+          "Spare Reed",
+          "Tuning Fork",
+          "Drum Stick",
+          "Triangle",
+          "Sheet Clip"
+        ]
+      }
+    ]
+  },
+  "87": {
+    "name": "Midnight Railway",
+    "characters": [
+      {
+        "name": "Alba",
+        "theme": "Night driver",
+        "parts": [
+          "Brake Lever",
+          "Steam Valve",
+          "Signal Lamp",
+          "Pressure Dial",
+          "Oil Rag",
+          "Whistle Cord",
+          "Coal Scoop",
+          "Cap Badge",
+          "Route Map",
+          "Firebox Key"
+        ]
+      },
+      {
+        "name": "Clive",
+        "theme": "Signal operator",
+        "parts": [
+          "Red Flag",
+          "Green Flag",
+          "Bell Tapper",
+          "Switch Lever",
+          "Relay Box",
+          "Copper Coil",
+          "Line Chart",
+          "Log Book",
+          "Desk Lamp",
+          "Token"
+        ]
+      },
+      {
+        "name": "Ada",
+        "theme": "Station clock repairer",
+        "parts": [
+          "Clock Face",
+          "Brass Gear",
+          "Hour Hand",
+          "Tick Spring",
+          "Winder",
+          "Chain",
+          "Glass Disc",
+          "Pinion",
+          "Axle",
+          "Safety Clip"
+        ]
+      },
+      {
+        "name": "Reed",
+        "theme": "Parcel clerk",
+        "parts": [
+          "Address Label",
+          "Postage Stamp",
+          "Ink Roller",
+          "Parcel Tape",
+          "Brown Paper",
+          "Scales",
+          "Stamp Pad",
+          "Twine",
+          "Mail Bag",
+          "Wax Seal"
+        ]
+      },
+      {
+        "name": "Fern",
+        "theme": "Dining car cook",
+        "parts": [
+          "Soup Ladle",
+          "Bread Knife",
+          "Butter Dish",
+          "Dinner Gong",
+          "Table Salt",
+          "Gravy Boat",
+          "Pan Lid",
+          "Teapot",
+          "Oven Cloth",
+          "Order Pad"
+        ]
+      },
+      {
+        "name": "Sandy",
+        "theme": "Platform porter",
+        "parts": [
+          "Cart Wheel",
+          "Parcel Hook",
+          "Handle Grip",
+          "Porter Hat",
+          "Luggage Strap",
+          "Tip Coin",
+          "Locker Key",
+          "Bag Tag",
+          "Trolley Brake",
+          "Glove"
+        ]
+      },
+      {
+        "name": "Rory",
+        "theme": "Sleeper car steward",
+        "parts": [
+          "Blanket",
+          "Feather Pillow",
+          "Water Glass",
+          "Sleep Mask",
+          "Spare Towel",
+          "Curtain Ring",
+          "Reading Light",
+          "Door Chain",
+          "Wake-up List",
+          "Eyelet"
+        ]
+      },
+      {
+        "name": "Dot",
+        "theme": "Ticket inspector",
+        "parts": [
+          "Ticket Punch",
+          "Day Pass",
+          "Pocket Watch",
+          "Onward Ticket",
+          "Receipt Roll",
+          "Stub",
+          "Timetable",
+          "Badge Pin",
+          "Permit",
+          "Fare Chart"
+        ]
+      },
+      {
+        "name": "Nico",
+        "theme": "Track keeper",
+        "parts": [
+          "Sleeper",
+          "Track Bolt",
+          "Socket Wrench",
+          "Warning Sign",
+          "Head Torch",
+          "Steel Clamp",
+          "Ruler",
+          "Spirit Level",
+          "Wheel Gauge",
+          "Radio"
+        ]
+      },
+      {
+        "name": "May",
+        "theme": "Last passenger",
+        "parts": [
+          "Train Ticket",
+          "Bag Handle",
+          "House Key",
+          "Folded Paper",
+          "Travel Book",
+          "Woolly Scarf",
+          "Earpiece",
+          "Camera",
+          "Picture Frame",
+          "Teddy Bear"
+        ]
+      }
+    ]
+  },
+  "153": {
+    "name": "Cloud Kitchen",
+    "characters": [
+      {
+        "name": "Jo",
+        "theme": "Airship pastry chef",
+        "parts": [
+          "Cloud Whisk",
+          "Sun Jam",
+          "Star Cutter",
+          "Butter Curl",
+          "Moon Cake",
+          "Pie Tin",
+          "Pastry Wheel",
+          "Sugar Dot",
+          "Crumb",
+          "Apron Tie"
+        ]
+      },
+      {
+        "name": "Elio",
+        "theme": "Sunbeam farmer",
+        "parts": [
+          "Sun Hat",
+          "Glass Prism",
+          "Gold Seed",
+          "Dawn Bell",
+          "Glass Jar",
+          "Silver Net",
+          "Amber Glove",
+          "Warm Ray",
+          "Sun Dial",
+          "Basket"
+        ]
+      },
+      {
+        "name": "Birdie",
+        "theme": "Balloon courier",
+        "parts": [
+          "Map Case",
+          "Parcel Hook",
+          "Silk Patch",
+          "Flame Dial",
+          "Sand Bag",
+          "Wind Flag",
+          "Compass",
+          "Delivery Note",
+          "Rope Coil",
+          "Basket Latch"
+        ]
+      },
+      {
+        "name": "Ludo",
+        "theme": "Weather brewer",
+        "parts": [
+          "Rain Funnel",
+          "Snow Scoop",
+          "Rainbow Tap",
+          "Frost Flask",
+          "Copper Still",
+          "Steam Tube",
+          "Ice Tongs",
+          "Mist Jug",
+          "Thunder Cup",
+          "Storm Lid"
+        ]
+      },
+      {
+        "name": "Bea",
+        "theme": "Honey collector",
+        "parts": [
+          "Honeycomb",
+          "Wax Candle",
+          "Hive Key",
+          "Mesh Veil",
+          "Pollen Pot",
+          "Smoker",
+          "White Brush",
+          "Flower Seed",
+          "Sticky Spoon",
+          "Bee Bell"
+        ]
+      },
+      {
+        "name": "Vera",
+        "theme": "Aurora chef",
+        "parts": [
+          "Pale Ribbon",
+          "Green Glaze",
+          "Frozen Pea",
+          "Blue Flask",
+          "Midnight Ice",
+          "Silver Cone",
+          "Violet Flake",
+          "Twilight Jam",
+          "Polar Mint",
+          "Sugar Star"
+        ]
+      },
+      {
+        "name": "Ash",
+        "theme": "Oven keeper",
+        "parts": [
+          "Heat Stone",
+          "Mitt",
+          "Ember Tray",
+          "Moon Timer",
+          "Bread Peel",
+          "Oven Door",
+          "Metal Tong",
+          "Crust Brush",
+          "Spark",
+          "Flour Duster"
+        ]
+      },
+      {
+        "name": "Poppy",
+        "theme": "Tea pilot",
+        "parts": [
+          "Tea Leaf",
+          "Lemon Slice",
+          "Ginger Root",
+          "Sky Water",
+          "Strainer",
+          "Tea Tray",
+          "Pot Handle",
+          "Sugar Tong",
+          "Steam Spout",
+          "Cloud Cup"
+        ]
+      },
+      {
+        "name": "Gus",
+        "theme": "Comet catcher",
+        "parts": [
+          "Catcher Mitt",
+          "Tail Ribbon",
+          "Star Dust",
+          "Jar Cap",
+          "Meteor Crumb",
+          "Space Helmet",
+          "Orbit Map",
+          "Silver Hook",
+          "Net Handle",
+          "Comet Stone"
+        ]
+      },
+      {
+        "name": "Oona",
+        "theme": "Banquet host",
+        "parts": [
+          "Seating Plan",
+          "Name Card",
+          "Silk Napkin",
+          "Star Lantern",
+          "Dessert Fork",
+          "Velvet Chair",
+          "Silver Plate",
+          "Menu",
+          "Table Runner",
+          "Flower Vase"
+        ]
+      }
+    ]
+  }
+}

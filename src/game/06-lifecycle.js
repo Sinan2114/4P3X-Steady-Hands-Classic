@@ -90,7 +90,7 @@ function mountBoard() {
     <header>
       ${btn('pause', 'Ⅱ', 'square')}
       <div class="name">
-        <small>WORLD ${num(world() + 1)} · ${worldName()}</small>
+        <small>${boardLabel()} · ${worldName()}</small>
         <strong>${esc(cast[person].name)}</strong>
       </div>
       ${btn('sound', data.pref.sound ? '♪' : '×♪', 'square')}
@@ -197,11 +197,11 @@ function playerDigits(points, index) {
 function scores() {
   const count = tableSave.owners.filter(Boolean).length;
   const cells = Math.max(1, 4 - tableSave.faults);
-  const warning = 'Session only. Export before closing.';
+  const warning = extraMode() ? 'Session only' : 'Session only. Export before closing.';
   $('scores').innerHTML = `
     ${tableSave.points.slice(0, data.players).map(playerDigits).join('')}
     <strong>${count}/10</strong>
-    <span id="session" role="status" ${storage ? 'hidden' : ''}
+    <span id="session" role="status" ${modeSaved() ? 'hidden' : ''}
       title="${warning}" aria-label="${warning}">!</span>
     <div class="cells" role="img" aria-label="Battery ${cells} of 4">
       ${[0, 1, 2, 3].map((i) => `<i class="${i < cells ? 'lit' : ''}"></i>`).join('')}

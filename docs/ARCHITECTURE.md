@@ -13,6 +13,10 @@ The game uses a single private closure assembled by the standard-library packer.
 | game/01–04 | Save schema, session variables, audio and board data |
 | game/05–07 | Menu, stage lifecycle, input handlers |
 | game/08–10 | Outcomes, game loop, paint and events |
+| game/11 | Daily selection, validated invitations and personal records |
+| game/12 | Local QR encoding and branded score card renderer |
+| game/13 | Community world validation, selection and separate storage |
+| game/14 | Optional native sharing, direct PNG and clipboard fallbacks |
 
 ## First open and recovery
 
@@ -20,7 +24,7 @@ The short `src/start.html` panel is visible before startup. Preview-only viewers
 
 ## Data and source boundaries
 
-The numbers in filenames define the load order. The retired 11 helper has no replacement. A single closure keeps browser globals private. The build script checks the complete list of expected files, writes a short filename comment before each section, and packs an inert JSON block separately from the two executable scripts. The game reads that block on startup. World records and numeric profiles do not clutter the script.
+The lists in build.py define the load order. The events module runs last, after all state is initialised. A single closure keeps browser globals private. The build script checks the complete list of expected files, writes a short filename comment before each section, and packs an inert JSON block separately from the two executable scripts. The game reads that block on startup. World records and numeric profiles do not clutter the script.
 
 The base roster keeps a compact row per character, with three fields separated by a vertical bar. Each row holds a name, a theme and a comma-separated list of ten labels. The original first ten characters are defined in 05-characters.js. The 200 world records use named fields for name, light and motif. Samples in piece-shapes.json are thousandths of a board unit.
 

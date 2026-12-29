@@ -3,6 +3,8 @@ let previousAction = null;
 
 function home() {
   stop();
+  leaveCommunity();
+  leaveChallenge();
   setup();
 
   const preview = picture();
@@ -46,7 +48,10 @@ function homePanel() {
       ${btn('help', 'How to play')}
       ${btn('settings', 'Settings')}
     </div>
-    <footer>${btn('records', '★ Records')}<span>v__CLASSIC_VERSION__ · OFFLINE</span></footer>
+    <footer>
+      ${btn('challenges', 'Challenges', 'gold')}
+      ${btn('records', 'Hall of Fame', 'teal')}
+    </footer>
     <small id="warn" ${storage ? 'hidden' : ''}>
       ${esc(storageReason || 'Session only')} · Export before closing
     </small>
@@ -59,6 +64,7 @@ function sheet(title, content) {
   modal.setAttribute('aria-label', title);
   modal.querySelector('button').ariaLabel = 'Close';
   if (!modal.open) modal.showModal();
+  else modal.querySelector('header button').focus({ preventScroll: true });
   modal.scrollTop = 0;
 }
 
@@ -144,6 +150,7 @@ function options() {
     <p>VexSpark™ uses a local English voice when your browser offers one.
        On-screen instructions work without speech.</p>
     <p data-session role="status" ${storage ? 'hidden' : ''}>Session only. Export before closing.</p>
+    <p>Export covers Classic boards and settings. Challenges and guest worlds stay on this device.</p>
     <p data-saved ${storage ? '' : 'hidden'}>Progress saves after each turn when browser storage is available.
       Export a Classic backup before moving devices or opening a new HTML file.</p>
     <div class="pair">${btn('export', 'Export save')}${btn('import', 'Import save')}</div>
@@ -227,7 +234,7 @@ function records() {
     [worlds.size === 200, 'All 200 worlds'],
   ];
   sheet(
-    'Records',
+    'Hall of Fame',
     `
     <div class="stats">
       <b>${worlds.size} / 200</b> worlds cleared<br>
@@ -235,6 +242,8 @@ function records() {
       <b>${data.clean}</b> flawless boards<br>
       <b>${data.boards[roundKey()]?.best || 0}</b> best on this board
     </div>
+    ${scoreButton(data.boards[roundKey()])}
+    ${hallOfFame()}
     <h3>Badges</h3>
     ${badges.map(([earned, name]) => `<p>${earned ? '★' : '☆'} ${name}</p>`).join('')}
   `
@@ -259,8 +268,9 @@ function help() {
        You can always finish.</p>
     <details>
       <summary>Offline play and credits</summary>
-      <p>Progress is stored in this browser when available. Use Settings to export a backup
-         before changing files or devices. The game sends no scores or saves online.</p>
+      <p>Classic Edition v__CLASSIC_VERSION__ · OFFLINE</p>
+      <p>Classic progress is stored in this browser when available. Use Settings to export a backup
+         before changing files or devices. Only share your score if you choose.</p>
       <pre>${esc($('credits').textContent)}</pre>
     </details>
     ${btn('close', 'Got it', 'main')}

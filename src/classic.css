@@ -1061,3 +1061,134 @@ dialog h2 {
     min-height: 34px;
   }
 }
+
+/* Keep both entry points within the existing case, including short phone screens. */
+footer button {
+  flex: 1;
+  padding: 2px;
+  border: 2px solid var(--navy);
+  box-shadow: 0 2px #101e2c;
+  font-size: clamp(11px, 3.5vw, 15px);
+  line-height: 1.05;
+}
+button.teal {
+  color: white;
+  background: linear-gradient(#13777b, #075059);
+}
+button.gold {
+  color: var(--navy);
+  background: linear-gradient(#ffe294, #ffbf28);
+}
+.ticket {
+  background: repeating-linear-gradient(-45deg, #ffffff04 0 3px, transparent 3px 7px), #083f4c;
+  border-radius: 16px;
+  border: 3px solid var(--navy);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+.ticket b {
+  display: block;
+  color: #ffdc70;
+  letter-spacing: 0.06em;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+.ticket div {
+  margin-block: 13px;
+  font-size: 15px;
+}
+.ticket strong {
+  display: block;
+  font:
+    700 37px/1.1 Head,
+    sans-serif;
+  text-transform: uppercase;
+  margin-block: 6px;
+}
+.ticket .gold {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.finePrint,
+#guestStorage,
+#guestNotice {
+  margin: 10px auto;
+  text-align: center;
+  font-size: 14px;
+}
+.invitation,
+#cardView {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.invitation h3 {
+  margin: 14px 0 6px;
+}
+#inviteQR {
+  display: block;
+  width: min(100%, 225px);
+  height: auto;
+  margin: 0 auto 10px;
+  image-rendering: pixelated;
+  outline: 2px solid var(--navy);
+  border-radius: 6px;
+}
+#inviteLink {
+  width: 100%;
+  border: 1px solid var(--teal);
+  padding: 9px;
+  border-radius: 6px;
+  color: var(--teal);
+  font-size: 16px;
+  background: white;
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
+}
+#ticketArt {
+  width: min(100%, 49dvh);
+  height: auto;
+  border-radius: 10px;
+}
+.ranks li {
+  margin-bottom: 6px;
+}
+.ranks b {
+  color: var(--teal);
+}
+dialog,
+.ticket,
+.ranks,
+#guestGoal {
+  overflow-wrap: anywhere;
+}
+dialog .pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+dialog small[role='status'] {
+  margin: 8px auto;
+}
+/* Keep the link and actions in view together on phone-sized screens. */
+@media (max-height: 870px) {
+  dialog:has(.invitation) {
+    max-height: 96dvh;
+    padding-bottom: 10px;
+  }
+  dialog:has(.invitation) header {
+    padding: 3px 0;
+  }
+  .invitation h3 {
+    margin: 5px 0;
+    font-size: 16px;
+  }
+  dialog:has(.invitation) .ticket {
+    padding: 9px;
+  }
+  dialog:has(.invitation) .ticket div {
+    margin-block: 6px;
+  }
+  .invitation #inviteQR {
+    width: min(100%, 180px);
+  }
+}

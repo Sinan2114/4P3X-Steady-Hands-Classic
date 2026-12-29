@@ -55,6 +55,7 @@ jobs:
           python tests/migration_and_world.py
           python tests/resilience.py
           python tests/controls_test.py
+          python tests/challenges.py
           python tests/rounds.py
           python tests/download.py
           python tests/audio_failure.py

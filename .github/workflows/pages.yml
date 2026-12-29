@@ -1,0 +1,52 @@
+# 4P3X AI™ · © 2026 Kyzel Kreates™
+name: Publish Classic on GitHub Pages
+
+# A maintainer chooses when the tested beta goes live. Never deploy from a pull request.
+'on':
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: classic-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build and check the reviewed offline game
+        run: |
+          python3 tools/check_source.py
+          python3 build.py
+          python3 tools/audit.py
+          (cd dist && sha256sum --strict -c ../docs/PLAYABLE.sha256)
+          mkdir _site
+          install -m 644 dist/SteadyHands-2.0.0.html _site/index.html
+          cmp dist/SteadyHands-2.0.0.html _site/index.html
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish the single game file
+        id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

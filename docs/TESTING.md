@@ -50,6 +50,18 @@ The tests simulate device speech availability, touch input, storage errors and g
 5. Check solo and two-player turns, scores, board replay and the World 200 wrap. Test export and import on a spare save.
 6. Report the device, browser version, orientation, world, character, settings, expected behaviour and steps to reproduce. Remove personal information.
 
+### Keyboard-only first lift walkthrough
+
+Use this check in a desktop browser with a fresh solo board and the default Standard difficulty to verify one full turn without a mouse:
+
+1. From the title screen, keep **World 001** (*Games Room*) selected and press **Tab** until **Play ▶** has focus, then press **Enter** (or **Space**).
+2. **Select a piece:** **Pip** opens with focus already on **Tick-tock** inside the **Play board** group, the score at `0000`, the cleared count at `0/10`, **Battery 4 of 4**, and the prompt *Choose a piece*. Use **Tab** / **Shift+Tab** if you want to inspect other pieces, then return to **Tick-tock** and press **Enter** to select it. Focus moves directly to **Play board** (`#stage`), the caption changes to `Tick-tock · 100 pts`, the status reads *Move both tips inside the rim*, and the action button shows **Lower**.
+3. **Lower:** Use the **Arrow keys** to move both tweezer tips inside the rim until the status reads *Inside the rim · lower now* and **Lower** highlights green. (Toggle **Fine** if you need slower movement.) Wait until **Lower** is enabled, then press **Space** or **Enter** to lower. Pressing **Space** before steering triggers *Rim contact* (*Buzz · Score remains zero*) and drops **Battery** by one.
+4. **Grip:** Use the **Arrow keys** to align the tips over the gold pin until the status reads *On the pin · grip now* (or *Tap briefly · fragile!* for a fragile piece such as Tick-tock) and **Grip** highlights green. Tap **Space** or **Enter** briefly to grip (do not hold longer than needed on fragile pieces).
+5. **Lift:** Use the **Arrow keys** to bring the piece to the centre of the opening until the status reads *Clear · lift now* and **Lift** highlights green (if shutters are present, wait until they open). Press **Space** or **Enter** to lift.
+6. **After a successful lift:** The result deck displays `Lifted! +100` with `Tick-tock` beneath it, the player score increases by `100`, the piece is marked as cleared (`1/10`), and the turn advances cleanly.
+7. **Pause and resume:** During an unfinished lift, press **Escape**. The **Paused** dialog (*Games Room · Pip*) opens with focus on the **Close** (`×`) button. Press **Escape** again (or **Tab** to **Resume** and press **Enter**) to close the dialog; focus returns to **Play board** (`#stage`). Resuming preserves the current attempt. If you save and exit to the title screen, completed lifts and buzzes are saved, while an unfinished lift restarts when you return.
+
 ## Reproduce the release
 
 Compare the standalone game's SHA-256 with [PLAYABLE.sha256](PLAYABLE.sha256). The optional packaging command requires the tested HTML digest to match. For development builds use `python build.py` alone.

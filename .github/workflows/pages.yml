@@ -29,8 +29,9 @@ jobs:
           python3 tools/audit.py
           (cd dist && sha256sum --strict -c ../docs/PLAYABLE.sha256)
           mkdir _site
-          install -m 644 dist/SteadyHands-2.1.0.html _site/index.html
-          cmp dist/SteadyHands-2.1.0.html _site/index.html
+          page="$(python3 -c 'from build import DEFAULT_OUTPUT; print(DEFAULT_OUTPUT)')"
+          install -m 644 "$page" _site/index.html
+          cmp "$page" _site/index.html
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site

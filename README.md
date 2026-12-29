@@ -15,7 +15,7 @@
 
 **Can you clear ten pieces without a buzz?** Start with Pip in the Games Room. Guide the tweezers inside the rim, grip the gold pin and lift. A buzz costs up to 25 points and ends your turn. Play solo or pass the device to a friend.
 
-**[Play now](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)** · [Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.0/SteadyHands-2.1.0.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.0/SteadyHands-2.1.0.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.0/SteadyHands-2.1.0-Source.zip) · [v2.1.0 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.0)
+**[Play now](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)** · [Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.1/SteadyHands-2.1.1-Source.zip) · [v2.1.1 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.1)
 
 ## Can you beat the buzz?
 
@@ -64,7 +64,7 @@ Download and extract the source ZIP above, or use a checkout of this repository.
 python build.py
 ```
 
-Open `dist/SteadyHands-2.1.0.html`. The build uses the Python standard library and bundled assets. No package installation or internet connection is required. The extra `dist/check.js` is for testing.
+Open `dist/SteadyHands-2.1.1.html`. The build uses the Python standard library and bundled assets. No package installation or internet connection is required. The extra `dist/check.js` is for testing.
 
 ## Make a world
 

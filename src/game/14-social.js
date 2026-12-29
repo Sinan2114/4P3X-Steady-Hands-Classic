@@ -53,6 +53,18 @@ function scoreButton(board) {
     : '';
 }
 
+// A score card is a single, bounded still. Encode it once at preview time.
+// Some mobile browsers defer the canvas export callback while a dialog is
+// open. Keep both the download and the native file ready for the next tap.
+function cardPng(canvas) {
+  const payload = canvas.toDataURL('image/png').split(',')[1];
+  if (!payload) throw Error('No PNG data');
+  const binary = atob(payload);
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+  return new Blob([bytes], { type: 'image/png' });
+}
+
 function showCard() {
   const board = playing ? tableSave : data.boards[roundKey()];
   if (!board) return;
@@ -104,39 +116,58 @@ function showCard() {
   const share = modal.querySelector('[data-a=sendCard]');
   const download = modal.querySelector('[data-a=saveCard]');
   const fileName = 'SteadyHands-W' + (world() + 1) + '-' + points + '.png';
-  share.disabled = true;
-  download.onclick = () => {
-    const link = document.createElement('a');
-    link.href = card.toDataURL('image/png');
-    link.download = fileName;
-    link.click();
-    note.textContent = 'Check your downloads for the PNG.';
-  };
+  share.disabled = download.disabled = true;
   const downloadOnly = () => {
     share.remove();
     download.parentElement.classList.remove('pair');
-    note.textContent = 'Save the picture to share it from your photos.';
+    note.textContent = 'Save the PNG or press and hold the picture.';
+  };
+  let blob;
+  try {
+    blob = cardPng(card);
+  } catch {
+    note.textContent = 'Unable to create this PNG. Close the card and try again.';
+    return;
+  }
+
+  // Avoid long data addresses. A real image also gives mobile users
+  // a press-and-hold option when an embedded viewer suppresses downloads.
+  const picture = new Image();
+  picture.alt = label;
+  picture.id = card.id;
+  picture.src = URL.createObjectURL(blob);
+  const cleanup = new MutationObserver(() => {
+    if (modal.open && picture.isConnected) return;
+    cleanup.disconnect();
+    URL.revokeObjectURL(picture.src);
+  });
+  picture.style.webkitTouchCallout = 'default';
+  picture.style.userSelect = 'auto';
+  card.replaceWith(picture);
+  cleanup.observe(modal, { childList: true, attributes: true, attributeFilter: ['open'] });
+  download.disabled = false;
+  download.onclick = () => {
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = fileName;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+    note.textContent = 'Check Downloads. You can also press and hold the picture.';
   };
   if (!navigator.canShare || !navigator.share || !window.File) return downloadOnly();
-  // Prepare before the tap. Waiting for a large canvas export during a tap
-  // can lose transient user activation on mobile browsers.
-  card.toBlob((blob) => {
-    if (!card.isConnected) return;
-    if (!blob) return downloadOnly();
-    try {
-      const file = new File([blob], fileName, { type: 'image/png' });
-      const payload = { files: [file] };
-      if (!navigator.canShare(payload)) return downloadOnly();
-      share.disabled = false;
-      share.onclick = async () => {
-        try {
-          await navigator.share(payload);
-        } catch (error) {
-          if (error.name !== 'AbortError') downloadOnly();
-        }
-      };
-    } catch {
-      downloadOnly();
-    }
-  });
+  try {
+    const file = new File([blob], fileName, { type: 'image/png' });
+    const payload = { files: [file] };
+    if (!navigator.canShare(payload)) return downloadOnly();
+    share.disabled = false;
+    share.onclick = async () => {
+      try {
+        await navigator.share(payload);
+      } catch (error) {
+        if (error.name !== 'AbortError') downloadOnly();
+      }
+    };
+  } catch {
+    downloadOnly();
+  }
 }

@@ -167,7 +167,7 @@ class BuildTests(TemporaryOutputs):
         )
         self.assertEqual(backup.read_bytes(), b"keep")
         self.cli("build.py", "--world-pack", self.pack, success=False)
-        self.cli("build.py", "--version", "2.1.0", success=False)
+        self.cli("build.py", "--version", build.VERSION + "-custom", success=False)
         self.assertTrue(build.DEFAULT_OUTPUT.read_bytes() == self.release)
 
     def test_reject_version_and_output_mistakes(self):

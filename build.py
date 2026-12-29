@@ -14,10 +14,10 @@ from pathlib import Path
 from tools.worlds import load_pack, unique_pairs
 
 ROOT = Path(__file__).resolve().parent
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 BRAND = "4P3X AI™ · © 2026 Kyzel Kreates™"
 BANNER = f"/* {BRAND} */"
-DEFAULT_OUTPUT = ROOT / "dist" / "SteadyHands-2.0.0.html"
+DEFAULT_OUTPUT = ROOT / "dist" / "SteadyHands-2.1.0.html"
 SAVE_KEY = "4p3x.steadyhands.classic.1"
 ENGINE = (
     "00-shared",
@@ -46,6 +46,10 @@ GAME = (
     "07-controls",
     "08-round",
     "09-render",
+    "11-challenges",
+    "12-share",
+    "13-community",
+    "14-social",
     "10-events",
 )
 # Pinned to the recovered Classic assets. This detects drift, without certifying origin or rights.
@@ -99,7 +103,7 @@ def dump(value):
 def source_sections(folder, names):
     root = ROOT / "src" / folder
     wanted = [f"{name}.js" for name in names]
-    if sorted(p.name for p in root.glob("*.js")) != wanted:
+    if sorted(p.name for p in root.glob("*.js")) != sorted(wanted):
         raise ValueError(f"Unexpected source layout in src/{folder}. Check the module list.")
     sections = []
     for name in wanted:
@@ -166,6 +170,7 @@ def game_data(custom):
             worldMetadata=worlds,
             pieceProfiles=profiles,
             custom=custom,
+            communityPacks=load_pack(ROOT / "data/community.json"),
             saveKey=key,
         )
     )
@@ -181,7 +186,7 @@ def game_script(version):
         "'use strict';",
         "if (typeof document.getElementById('modal')?.showModal !== 'function') return;",
         "if (typeof window.CanvasRenderingContext2D?.prototype.roundRect !== 'function') return;",
-        "const {roster, worldMetadata, pieceProfiles, custom, saveKey} =",
+        "const {roster, worldMetadata, pieceProfiles, custom, saveKey, communityPacks} =",
         "  JSON.parse(document.getElementById('classic-data').textContent);",
         *engine,
         *game,
@@ -261,7 +266,7 @@ def build(out=DEFAULT_OUTPUT, version=VERSION, world_pack=None):
             r"[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*)?", version
         )
     ):
-        raise ValueError("Use a dotted version such as 2.0.0")
+        raise ValueError("Use a dotted version such as 2.1.0")
     out = Path(out).absolute()
     if out.suffix.lower() != ".html" or out.is_symlink() or out.parent.resolve() != out.parent:
         raise ValueError("Choose a direct output path ending in .html")

@@ -15,7 +15,19 @@
 
 **Can you clear ten pieces without a buzz?** Start with Pip in the Games Room. Guide the tweezers inside the rim, grip the gold pin and lift. A buzz costs up to 25 points and ends your turn. Play solo or pass the device to a friend.
 
-**[Play now](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)** · [Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.0.0/SteadyHands-2.0.0-Source.zip) · [v2.0.0 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.0.0)
+**[Play now](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/)** · [Download HTML](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.0/SteadyHands-2.1.0.html) · [Player ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.0/SteadyHands-2.1.0.zip) · [Source ZIP](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/download/v2.1.0/SteadyHands-2.1.0-Source.zip) · [v2.1.0 beta](https://github.com/kyzelkreates/4P3X-Steady-Hands-Classic/releases/tag/v2.1.0)
+
+## Can you beat the buzz?
+
+[**Try today's challenge**](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#daily) · [**Open Challenges**](https://kyzelkreates.github.io/4P3X-Steady-Hands-Classic/#challenges)
+
+- **Daily challenge** gives everyone the same solo board and Standard difficulty at midnight UTC. A dated invitation keeps that board playable after the day changes.
+- **Challenge a friend** uses your selected character and difficulty. Copy the link or let someone scan the QR code. Both challenges use a wider grip with adaptive difficulty off.
+- **Share my score** appears after a lift or a buzz in Pause and at the finish. Save a PNG or use your device’s share menu where supported. The score stays on your device until you share it.
+- **Hall of Fame** shows your ten highest Classic board records, badges and recent challenges. It also lets you share your current Classic board.
+- **Community worlds** includes Lantern Harbour, Midnight Railway and Cloud Kitchen. Load an original JSON pack to try it without rebuilding. Imported worlds last for the current session. Their score cards leave out the invitation to avoid sending the wrong board.
+
+Classic saves and exports keep their existing format. Community starters and up to 60 recent challenge boards save separately in your browser. Opening a challenge never replaces a Classic board. No server receives your progress.
 
 ## Your first lift
 
@@ -52,7 +64,7 @@ Download and extract the source ZIP above, or use a checkout of this repository.
 python build.py
 ```
 
-Open `dist/SteadyHands-2.0.0.html`. The build uses the Python standard library and bundled assets. No package installation or internet connection is required. The extra `dist/check.js` is for testing.
+Open `dist/SteadyHands-2.1.0.html`. The build uses the Python standard library and bundled assets. No package installation or internet connection is required. The extra `dist/check.js` is for testing.
 
 ## Make a world
 
